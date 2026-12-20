@@ -1,0 +1,161 @@
+ <!-- ECO 11.12.2026: посадочная страница «Шкафы и гардеробные на заказ». --> <style>
+.eco-lp{--bg:#fff;--card:#F8F6F0;--tx:#2e2e2e;--mut:#6b675f;--gold:#d5ac63;--gold2:#8a6a2f;--line:#e8e2d6;font-family:'Manrope',Arial,sans-serif;color:var(--tx);background:var(--bg)}
+html[data-eco-theme="dark"] .eco-lp{--bg:#1c1a17;--card:#25221d;--tx:#efe9df;--mut:#b5ad9f;--gold2:#d5ac63;--line:#3a352d}
+.eco-lp *{box-sizing:border-box}
+.eco-lp__band{padding:56px 20px}.eco-lp__band--c{background:var(--card)}
+.eco-lp__in{max-width:1160px;margin:0 auto}
+.eco-lp__crumbs{font-size:13px;color:var(--mut);margin-bottom:18px}.eco-lp__crumbs a{color:var(--mut);text-decoration:none;border-bottom:1px solid var(--line)}
+.eco-lp__hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.eco-lp h1{font-size:42px;line-height:1.12;font-weight:700;margin:0 0 16px}
+.eco-lp h2{font-size:32px;line-height:1.2;font-weight:700;margin:0 0 12px}
+.eco-lp h3{font-size:20px;line-height:1.3;font-weight:700;margin:0 0 8px}
+.eco-lp p,.eco-lp li{font-size:17px;line-height:1.65}
+.eco-lp p{margin:0 0 14px}
+.eco-lp__lead{font-size:19px!important;color:var(--mut)}
+.eco-lp__sub{color:var(--mut);max-width:760px;margin-bottom:28px!important}
+.eco-lp__price{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px}
+.eco-lp__price span{background:var(--card);border-radius:999px;padding:10px 18px;font-weight:700;font-size:16px}
+.eco-lp__band--c .eco-lp__price span{background:var(--bg)}
+.eco-lp__price b{color:var(--gold2)}
+.eco-lp__btns{display:flex;flex-wrap:wrap;gap:12px}
+.eco-lp__btn{display:inline-block;background:#d5ac63;color:#2e2e2e!important;text-decoration:none;font-weight:700;border-radius:999px;padding:15px 28px;font-size:16px}
+.eco-lp__btn--o{background:transparent;color:var(--tx)!important;border:1.5px solid #d5ac63}
+.eco-lp__ph{margin:0}
+.eco-lp__ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:18px;display:block;background:var(--card)}
+.eco-lp__ph figcaption{font-size:13px;color:var(--mut);margin-top:8px}
+.eco-lp__perks{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.eco-lp__perks div{border-top:2px solid var(--gold);padding-top:12px;font-size:15px;line-height:1.45;color:var(--mut)}
+.eco-lp__perks b{display:block;color:var(--tx);font-size:17px;margin-bottom:2px}
+.eco-lp__cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.eco-lp__cards--3{grid-template-columns:repeat(3,1fr)}
+.eco-lp__card{background:var(--card);border-radius:16px;padding:22px}
+.eco-lp__band--c .eco-lp__card{background:var(--bg)}
+.eco-lp__card p{font-size:15px;color:var(--mut);margin:0}
+.eco-lp__gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.eco-lp__two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.eco-lp ul.eco-lp__ticks{list-style:none;padding:0;margin:0 0 16px}
+.eco-lp__ticks li{position:relative;padding-left:28px;margin-bottom:8px}
+.eco-lp__ticks li::before{content:'';position:absolute;left:2px;top:9px;width:14px;height:8px;border-left:2.5px solid var(--gold);border-bottom:2.5px solid var(--gold);transform:rotate(-45deg)}
+.eco-lp__steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:s}
+.eco-lp__steps div{counter-increment:s;font-size:15px;line-height:1.5;color:var(--mut)}
+.eco-lp__steps div::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#d5ac63;color:#2e2e2e;font-weight:700;margin-bottom:10px}
+.eco-lp__steps b{display:block;color:var(--tx);font-size:16px;margin-bottom:4px}
+.eco-lp__faq{max-width:860px}
+.eco-lp__faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.eco-lp__faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;position:relative;padding-right:30px}
+.eco-lp__faq summary::-webkit-details-marker{display:none}
+.eco-lp__faq summary::after{content:'+';position:absolute;right:0;top:-3px;font-size:24px;color:var(--gold2)}
+.eco-lp__faq details[open] summary::after{content:'–'}
+.eco-lp__faq details p{margin:10px 0 0}
+.eco-lp__cta{background:#2e2e2e;color:#fff;border-radius:22px;padding:40px;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+html[data-eco-theme="dark"] .eco-lp__cta{background:#25221d;border:1px solid #3a352d}
+.eco-lp__cta h2{color:#fff}.eco-lp__cta p{color:#e6e0d6;margin:0}
+.eco-lp__cta .eco-lp__btn--o{color:#fff!important}
+.eco-lp__rel{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.eco-lp__rel a{background:var(--card);border-radius:999px;padding:11px 18px;text-decoration:none;color:var(--tx);font-weight:600;font-size:15px}
+/* interactive */
+.eco-lp-x{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:26px}
+.eco-lp-x__q{font-weight:700;margin:0 0 10px;font-size:16px}
+.eco-lp-x__opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.eco-lp-x__opts button{font:600 15px/1 'Manrope',Arial,sans-serif;border:1.5px solid var(--gold);background:transparent;color:var(--tx);border-radius:999px;padding:12px 18px;cursor:pointer}
+.eco-lp-x__opts button[aria-pressed="true"]{background:#d5ac63;color:#2e2e2e}
+.eco-lp-x__res{background:var(--card);border-radius:14px;padding:20px;border-left:4px solid var(--gold)}
+.eco-lp-x__res h4{margin:0 0 8px;font-size:18px}
+.eco-lp-x__res ul{margin:8px 0 0;padding-left:20px}
+.eco-lp-x__res li{font-size:15px;margin-bottom:6px}
+.eco-lp-x__big{font-size:34px;font-weight:700;color:var(--gold2);line-height:1.1;margin:4px 0 10px}
+.eco-lp-x__hint{font-size:13px;color:var(--mut);margin:12px 0 0!important}
+@media (max-width:980px){.eco-lp__cards{grid-template-columns:1fr 1fr}.eco-lp__steps{grid-template-columns:1fr 1fr 1fr}.eco-lp__perks{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){
+ .eco-lp__band{padding:40px 16px}
+ .eco-lp__hero,.eco-lp__two,.eco-lp__cta{grid-template-columns:1fr;gap:24px}
+ .eco-lp h1{font-size:30px}.eco-lp h2{font-size:25px}
+ .eco-lp p,.eco-lp li{font-size:16px}.eco-lp__lead{font-size:17px!important}
+ .eco-lp__cards,.eco-lp__cards--3,.eco-lp__gal{grid-template-columns:1fr}
+ .eco-lp__steps{grid-template-columns:1fr 1fr}
+ .eco-lp__cta{padding:28px 22px}
+}
+</style><div class="eco-lp"> <section class="eco-lp__band"><div class="eco-lp__in"> <nav class="eco-lp__crumbs" aria-label="Навигация"><a href="/">Главная</a> › <a href="/mebel">Мебель на заказ</a> › <a href="/mebel/shkafy-i-garderobnye">Шкафы и гардеробные</a> › Сергиев Посад</nav> <div class="eco-lp__hero"><div><h1>Шкафы и гардеробные на заказ в Сергиевом Посаде</h1><p class="eco-lp__lead">Шкафы-купе, распашные и встроенные шкафы, гардеробные и прихожие по размерам вашей квартиры или дома. Салон — на Вознесенской улице, 49А, рядом с автовокзалом, производство — в соседнем Хотькове.</p><div class="eco-lp__price"><span>шкаф <b>от 35 000 ₽</b> (от 25 000 ₽/пог. м)</span><span>гардеробная <b>от 65 000 ₽</b></span><span>прихожая <b>от 18 000 ₽/пог. м</b></span></div><div class="eco-lp__btns"><a class="eco-lp__btn" href="/vyzvat-zamershhika">Вызвать замерщика бесплатно</a><a class="eco-lp__btn eco-lp__btn--o" href="tel:+79932907749">+7 993 290-77-49</a></div></div><figure class="eco-lp__ph"><img src="https://thb.tildacdn.com/tila3362-3739-4735-b337-306130616335/-/resize/1200x/-/format/webp/work-256-1.jpg" srcset="https://thb.tildacdn.com/tila3362-3739-4735-b337-306130616335/-/resize/700x/-/format/webp/work-256-1.jpg 700w, https://thb.tildacdn.com/tila3362-3739-4735-b337-306130616335/-/resize/1200x/-/format/webp/work-256-1.jpg 1200w" sizes="(max-width:760px) 100vw, 50vw" alt="Шкаф во всю стену со стеклянной витриной и подсветкой" fetchpriority="high" decoding="async" width="1200" height="900"></figure></div> <div class="eco-lp__perks"><div><b>Замер и 3D-проект</b>бесплатно</div><div><b>От 14 дней</b>изготовление по вашим размерам</div><div><b>Рассрочка 0%</b>без первого взноса, 3–12 мес.</div><div><b>Салон</b>Вознесенская, 49А</div></div> </div></section> <section class="eco-lp__band"><div class="eco-lp__in eco-lp__two"><div><h2>Где посмотреть и заказать шкаф в Сергиевом Посаде</h2></div><div><p>В салоне на Вознесенской улице, 49А (этаж 1, рядом с автовокзалом) можно обсудить проект с менеджером, выбрать фасады и наполнение и договориться о замере. Салон работает с понедельника по субботу с 9:00 до 19:00, в воскресенье — с 10:00 до 18:00. Телефон салона: +7 (993) 281-01-38.</p><p>Шкафы делаем сами на своём производстве в Хотькове — это тот же Сергиево-Посадский округ, поэтому замерщик и сборщики приезжают без долгой дороги. Работаем с 2016 года и сделали больше 900 проектов мебели.</p><p>Шкаф можно заказать вместе с кухней или прихожей: модули из наличия и мебель по вашим размерам совмещаем в одном заказе, чтобы уложиться в бюджет.</p><p><a href="/sergiev" style="color:var(--gold2)">Кухни на заказ в Сергиевом Посаде</a></p></div></div></section> <section class="eco-lp__band eco-lp__band--c"><div class="eco-lp__in"><h2>Какие шкафы мы делаем</h2><p class="eco-lp__sub">Делаем на своём производстве по вашим размерам — без посредников.</p><div class="eco-lp__cards"><div class="eco-lp__card"><h3>Распашной шкаф</h3><p>Классика: дверцы открываются полностью, видно всё содержимое. Подходит, если перед шкафом есть место.</p></div><div class="eco-lp__card"><h3>Шкаф-купе</h3><p>Двери отъезжают в сторону — выручает в узких комнатах и коридорах. Двери можно сделать с зеркалом.</p></div><div class="eco-lp__card"><h3>Встроенный шкаф</h3><p>В нишу или от стены до стены, от пола до потолка. Без боковин и крыши, если их заменяют стены — так дешевле.</p></div><div class="eco-lp__card"><h3>Гардеробная комната</h3><p>Отдельная комната или угол спальни: открытые штанги, полки, ящики, подсветка. Помещается всё, включая чемоданы.</p></div></div></div></section> <section class="eco-lp__band eco-lp__band--c"><div class="eco-lp__in"><h2>Наши шкафы и гардеробные</h2><p class="eco-lp__sub">Фото с наших объектов в Сергиево-Посадском округе и соседних городах — мебель сделана и собрана нашей командой.</p><div class="eco-lp__gal"><figure class="eco-lp__ph"><img src="https://thb.tildacdn.com/tila3362-3739-4735-b337-306130616335/-/resize/1200x/-/format/webp/work-256-1.jpg" srcset="https://thb.tildacdn.com/tila3362-3739-4735-b337-306130616335/-/resize/700x/-/format/webp/work-256-1.jpg 700w, https://thb.tildacdn.com/tila3362-3739-4735-b337-306130616335/-/resize/1200x/-/format/webp/work-256-1.jpg 1200w" sizes="(max-width:760px) 100vw, 50vw" alt="Шкаф во всю стену со стеклянной витриной и подсветкой" loading="lazy" decoding="async" width="1200" height="900"></figure><figure class="eco-lp__ph"><img src="https://thb.tildacdn.com/tila3663-3139-4663-a362-323839643862/-/resize/1200x/-/format/webp/shchelkovo-shkafy-1.jpg" srcset="https://thb.tildacdn.com/tila3663-3139-4663-a362-323839643862/-/resize/700x/-/format/webp/shchelkovo-shkafy-1.jpg 700w, https://thb.tildacdn.com/tila3663-3139-4663-a362-323839643862/-/resize/1200x/-/format/webp/shchelkovo-shkafy-1.jpg 1200w" sizes="(max-width:760px) 100vw, 50vw" alt="Шкаф во всю стену с подсвеченной стеклянной нишей — Щёлково" loading="lazy" decoding="async" width="1200" height="900"></figure><figure class="eco-lp__ph"><img src="https://thb.tildacdn.com/tila3862-3738-4438-a165-393931383766/-/resize/1200x/-/format/webp/mytishchi-kuhnya-gar.jpg" srcset="https://thb.tildacdn.com/tila3862-3738-4438-a165-393931383766/-/resize/700x/-/format/webp/mytishchi-kuhnya-gar.jpg 700w, https://thb.tildacdn.com/tila3862-3738-4438-a165-393931383766/-/resize/1200x/-/format/webp/mytishchi-kuhnya-gar.jpg 1200w" sizes="(max-width:760px) 100vw, 50vw" alt="Шкаф-купе с матовыми вставками — Мытищи" loading="lazy" decoding="async" width="1200" height="900"></figure><figure class="eco-lp__ph"><img src="https://thb.tildacdn.com/tila3833-6566-4233-b166-393366386438/-/resize/1200x/-/format/webp/mytishchi-kuhnya-gar.jpg" srcset="https://thb.tildacdn.com/tila3833-6566-4233-b166-393366386438/-/resize/700x/-/format/webp/mytishchi-kuhnya-gar.jpg 700w, https://thb.tildacdn.com/tila3833-6566-4233-b166-393366386438/-/resize/1200x/-/format/webp/mytishchi-kuhnya-gar.jpg 1200w" sizes="(max-width:760px) 100vw, 50vw" alt="Гардеробная за дверями-купе — Мытищи" loading="lazy" decoding="async" width="1200" height="900"></figure><figure class="eco-lp__ph"><img src="https://thb.tildacdn.com/tila3834-6365-4135-b534-336263303762/-/resize/1200x/-/format/webp/work-269-1.jpg" srcset="https://thb.tildacdn.com/tila3834-6365-4135-b534-336263303762/-/resize/700x/-/format/webp/work-269-1.jpg 700w, https://thb.tildacdn.com/tila3834-6365-4135-b534-336263303762/-/resize/1200x/-/format/webp/work-269-1.jpg 1200w" sizes="(max-width:760px) 100vw, 50vw" alt="Прихожая: шкаф до потолка, ниша с крючками и банкетка" loading="lazy" decoding="async" width="1200" height="900"></figure><figure class="eco-lp__ph"><img src="https://thb.tildacdn.com/tila6237-3130-4564-a565-326137373463/-/resize/1200x/-/format/webp/hotkovo-kuhnya-raboc.jpg" srcset="https://thb.tildacdn.com/tila6237-3130-4564-a565-326137373463/-/resize/700x/-/format/webp/hotkovo-kuhnya-raboc.jpg 700w, https://thb.tildacdn.com/tila6237-3130-4564-a565-326137373463/-/resize/1200x/-/format/webp/hotkovo-kuhnya-raboc.jpg 1200w" sizes="(max-width:760px) 100vw, 50vw" alt="Шкаф-пенал в прихожую с открытыми нишами — Хотьково" loading="lazy" decoding="async" width="1200" height="900"></figure></div><p style="margin-top:22px"><a href="/nashi-raboty" style="color:var(--gold2)">Все наши работы</a></p></div></section> <section class="eco-lp__band"><div class="eco-lp__in eco-lp__two"><div><h2>Подберите наполнение шкафа</h2><p class="eco-lp__sub">Отметьте, что будете хранить, — покажем, какие секции нужны и какой ширины примерно получится шкаф.</p></div><div class="eco-lp-x" id="eco-lp-xw"> <p class="eco-lp-x__q">Что будете хранить? Отметьте всё нужное</p> <div class="eco-lp-x__opts" data-multi> <button aria-pressed="false" data-v="long">Пальто и платья</button> <button aria-pressed="false" data-v="short">Рубашки и пиджаки</button> <button aria-pressed="false" data-v="fold">Свитеры и футболки</button> <button aria-pressed="false" data-v="small">Бельё и мелочи</button> <button aria-pressed="false" data-v="shoes">Обувь</button> <button aria-pressed="false" data-v="bags">Сумки и чемоданы</button> <button aria-pressed="false" data-v="pants">Брюки</button> </div> <div class="eco-lp-x__res" aria-live="polite"></div> <p class="eco-lp-x__hint">Размеры — ориентир. Точную схему наполнения дизайнер нарисует в 3D-проекте под ваши вещи.</p> </div> <script>
+(function(){
+var box=document.getElementById('eco-lp-xw');if(!box)return;var res=box.querySelector('.eco-lp-x__res');
+var D={long:'Штанга для длинных вещей — секция высотой 150–170 см',
+short:'Штанга для коротких вещей — секция 90–110 см; можно две штанги одна над другой',
+fold:'Полки с шагом 30–35 см, глубина шкафа 55–60 см',
+small:'Выдвижные ящики с доводчиками и разделителями — на высоте пояса',
+shoes:'Наклонные или выдвижные обувные полки внизу шкафа',
+bags:'Антресоль под потолком — для сумок, чемоданов и сезонных вещей',
+pants:'Выдвижная брючница — брюки не мнутся и всё видно сразу'};
+function upd(){var on=[].slice.call(box.querySelectorAll('button[aria-pressed="true"]')).map(function(b){return b.getAttribute('data-v')});
+if(!on.length){res.innerHTML='<h4>Выберите, что будете хранить</h4><p style="margin:0">Покажем, какое наполнение понадобится.</p>';return}
+var w=on.length<=2?'от 100 см':on.length<=4?'от 150 см':'от 200 см или гардеробная комната';
+res.innerHTML='<h4>Вам понадобится</h4><div class="eco-lp-x__big">'+w+'</div><p style="margin:0">примерная ширина шкафа</p><ul>'+on.map(function(k){return '<li>'+D[k]+'</li>'}).join('')+'</ul>';}
+box.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');upd();});});
+upd();})();
+</script></div></section> <section class="eco-lp__band"><div class="eco-lp__in eco-lp__two"> <div><h2>Цены на шкафы и гардеробные</h2><div class="eco-lp__price"><span>шкаф <b>от 35 000 ₽</b> (от 25 000 ₽/пог. м)</span><span>гардеробная <b>от 65 000 ₽</b></span><span>прихожая <b>от 18 000 ₽/пог. м</b></span></div><ul class="eco-lp__ticks"><li>Размер шкафа и количество секций</li><li>Тип дверей: распашные, купе или без дверей</li><li>Фасады: ЛДСП Egger, МДФ в плёнке ПВХ, пластик, эмаль, зеркало</li><li>Наполнение: ящики, брючницы, пантографы, обувные полки</li><li>Фурнитура и подсветка полок и штанг</li></ul><p style="color:var(--mut)">Точную цену называем после бесплатного замера и фиксируем в договоре. Сборка — нашими сборщиками, 10–15% от стоимости мебели.</p></div> <div><h2>Материалы и фурнитура</h2><ul class="eco-lp__ticks"> <li>Корпус — ЛДСП класса эмиссии E1: Egger, «Увадрев»</li><li>Кромка на полиуретановом (PUR) клее</li><li>Фасады — Egger, AGT, Alvic, Eterno: плёнка ПВХ, пластик, эмаль, ЛДСП</li><li>Фурнитура — FIRMAX, Boyard, GTV, DTV, Blum, Hettich</li><li>Гарантия 3 года с FIRMAX, 5 лет с Blum или Hettich</li> </ul></div> </div></section> <section class="eco-lp__band eco-lp__band--c"><div class="eco-lp__in"><h2>Как мы работаем</h2><p class="eco-lp__sub">От замера до сборки — всё делаем сами.</p><div class="eco-lp__steps"> <div><b>Заявка</b>Позвоните или пришлите фото — подскажем по материалам и примерной цене.</div> <div><b>Замер и 3D-проект</b>Бесплатно. Дизайнер покажет шкаф в 3D до договора.</div> <div><b>Договор</b>Фиксируем цену и срок. Можно в рассрочку 0%.</div> <div><b>Производство</b>От 14 дней на нашем производстве, без посредников.</div> <div><b>Сборка</b>Своими мастерами, 10–15% от стоимости мебели.</div> </div></div></section> <section class="eco-lp__band"><div class="eco-lp__in"><h2>Частые вопросы</h2><div class="eco-lp__faq"><details><summary>Где в Сергиевом Посаде посмотреть материалы?</summary><p>В салоне на Вознесенской улице, 49А, этаж 1, рядом с автовокзалом. Пн–сб 9:00–19:00, вс 10:00–18:00. Перед визитом можно позвонить: +7 (993) 281-01-38.</p></details><details><summary>Можно сделать шкаф-купе в нишу в старой квартире?</summary><p>Да. Встроенный шкаф собираем по замеру ниши, без боковин и крыши, если их заменяют стены, — так он выходит дешевле. Неровные стены и потолок замерщик учтёт в проекте.</p></details><details><summary>Можно заказать шкаф вместе с кухней?</summary><p>Да. Кухню, шкафы и прихожую можно оформить одним заказом — один замер, один договор и одна доставка.</p></details><details><summary>Сколько стоит шкаф на заказ?</summary><p>Шкаф — от 35 000 ₽, в расчёте на погонный метр — от 25 000 ₽. Гардеробная — от 65 000 ₽, прихожая — от 18 000 ₽ за погонный метр. Цена зависит от высоты, фасадов и наполнения; точную сумму называем после бесплатного замера и фиксируем в договоре.</p></details><details><summary>Сколько времени занимает изготовление?</summary><p>От 14 дней на нашем производстве в Хотькове. Точный срок пишем в договоре.</p></details><details><summary>Как оплатить и есть ли рассрочка?</summary><p>Предоплата 50% от стоимости мебели, остаток — после доставки. Есть рассрочка 0% от компании: без первого взноса, на 3–12 месяцев, до 500 000 ₽.</p></details><details><summary>Какая гарантия?</summary><p>3 года на мебель с фурнитурой FIRMAX и 5 лет — с Blum или Hettich. Гарантия действует, если шкаф собирали наши сборщики: сборка оплачивается отдельно, 10–15% от стоимости мебели.</p></details></div></div></section> <section class="eco-lp__band" style="padding-top:0"><div class="eco-lp__in"> <div class="eco-lp__cta"><div><h2>Нарисуем ваш шкаф в 3D бесплатно</h2><p>Замерщик приедет в Сергиевом Посаде в удобное время, дизайнер покажет проект в 3D. Это ни к чему не обязывает.</p></div><div class="eco-lp__btns"><a class="eco-lp__btn" href="/vyzvat-zamershhika">Вызвать замерщика бесплатно</a><a class="eco-lp__btn eco-lp__btn--o" href="tel:+79932907749">+7 993 290-77-49</a></div></div> <h3 style="margin:36px 0 6px">Шкафы в других городах</h3><div class="eco-lp__rel"><a href="/mebel/shkafy-hotkovo">Хотьково</a><a href="/mebel/shkafy-dmitrov">Дмитров</a><a href="/mebel/shkafy-pushkino">Пушкино</a><a href="/mebel/shkafy-i-garderobnye">Москва и область</a></div><h3 style="margin:28px 0 6px">Смотрите также</h3><div class="eco-lp__rel"><a href="/mebel/prihozhie">Прихожие</a><a href="/mebel/tv-zony">ТВ-зоны</a><a href="/mebel">Вся мебель на заказ</a><a href="/sergiev">Кухни в Сергиевом Посаде</a></div> </div></section> </div> <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Шкафы и гардеробные на заказ в Сергиевом Посаде", "serviceType": "Изготовление шкафов и гардеробных на заказ", "description": "Шкафы, шкафы-купе, встроенные шкафы и гардеробные на заказ в Сергиевом Посаде. Салон на Вознесенской, 49А, своё производство в Хотькове. Замер и 3D-проект бесплатно.", "url": "https://ecokuhni-msk.ru/mebel/shkafy-sergiev-posad", "image": "https://thb.tildacdn.com/tila3362-3739-4735-b337-306130616335/-/resize/1200x/-/format/webp/work-256-1.jpg", "provider": {"@id": "https://ecokuhni-msk.ru/#org"}, "areaServed": {"@type": "City", "name": "Сергиев Посад"}, "offers": {"@type": "Offer", "priceCurrency": "RUB", "priceSpecification": {"@type": "UnitPriceSpecification", "price": 25000, "priceCurrency": "RUB", "unitText": "погонный метр", "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitCode": "MTR"}}, "description": "Шкаф от 35 000 ₽ (от 25 000 ₽ за погонный метр), гардеробные от 65 000 ₽, прихожие от 18 000 ₽ за погонный метр"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://ecokuhni-msk.ru/"}, {"@type": "ListItem", "position": 2, "name": "Мебель на заказ", "item": "https://ecokuhni-msk.ru/mebel"}, {"@type": "ListItem", "position": 3, "name": "Шкафы и гардеробные", "item": "https://ecokuhni-msk.ru/mebel/shkafy-i-garderobnye"}, {"@type": "ListItem", "position": 4, "name": "Сергиев Посад", "item": "https://ecokuhni-msk.ru/mebel/shkafy-sergiev-posad"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Где в Сергиевом Посаде посмотреть материалы?", "acceptedAnswer": {"@type": "Answer", "text": "В салоне на Вознесенской улице, 49А, этаж 1, рядом с автовокзалом. Пн–сб 9:00–19:00, вс 10:00–18:00. Перед визитом можно позвонить: +7 (993) 281-01-38."}}, {"@type": "Question", "name": "Можно сделать шкаф-купе в нишу в старой квартире?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Встроенный шкаф собираем по замеру ниши, без боковин и крыши, если их заменяют стены, — так он выходит дешевле. Неровные стены и потолок замерщик учтёт в проекте."}}, {"@type": "Question", "name": "Можно заказать шкаф вместе с кухней?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Кухню, шкафы и прихожую можно оформить одним заказом — один замер, один договор и одна доставка."}}, {"@type": "Question", "name": "Сколько стоит шкаф на заказ?", "acceptedAnswer": {"@type": "Answer", "text": "Шкаф — от 35 000 ₽, в расчёте на погонный метр — от 25 000 ₽. Гардеробная — от 65 000 ₽, прихожая — от 18 000 ₽ за погонный метр. Цена зависит от высоты, фасадов и наполнения; точную сумму называем после бесплатного замера и фиксируем в договоре."}}, {"@type": "Question", "name": "Сколько времени занимает изготовление?", "acceptedAnswer": {"@type": "Answer", "text": "От 14 дней на нашем производстве в Хотькове. Точный срок пишем в договоре."}}, {"@type": "Question", "name": "Как оплатить и есть ли рассрочка?", "acceptedAnswer": {"@type": "Answer", "text": "Предоплата 50% от стоимости мебели, остаток — после доставки. Есть рассрочка 0% от компании: без первого взноса, на 3–12 месяцев, до 500 000 ₽."}}, {"@type": "Question", "name": "Какая гарантия?", "acceptedAnswer": {"@type": "Answer", "text": "3 года на мебель с фурнитурой FIRMAX и 5 лет — с Blum или Hettich. Гарантия действует, если шкаф собирали наши сборщики: сборка оплачивается отдельно, 10–15% от стоимости мебели."}}]}]}</script> <style>
+.eco-lbx{position:fixed;inset:0;z-index:2147483000;background:rgba(18,16,12,.96);display:none;touch-action:none;-webkit-user-select:none;user-select:none;font-family:'Manrope',Arial,sans-serif}
+.eco-lbx.on{display:block}
+.eco-lbx__st{position:absolute;inset:0;overflow:hidden}
+.eco-lbx__img{position:absolute;left:50%;top:50%;max-width:calc(100vw - 32px);max-height:calc(100vh - 120px);transform-origin:center center;will-change:transform;transition:opacity .2s;-webkit-user-drag:none;cursor:zoom-in}
+.eco-lbx.zoomed .eco-lbx__img{cursor:grab}
+.eco-lbx__btn{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(213,172,99,.18);box-shadow:inset 0 0 0 1px rgba(213,172,99,.55);color:#f3e6cc;font-size:30px;line-height:46px;text-align:center;cursor:pointer;padding:0;transition:background .2s}
+.eco-lbx__btn:hover{background:rgba(213,172,99,.85)}
+.eco-lbx__x{top:14px;right:14px}
+.eco-lbx__p{left:18px;top:50%;margin-top:-24px}
+.eco-lbx__n{right:18px;top:50%;margin-top:-24px}
+.eco-lbx__bar{position:absolute;left:0;right:0;bottom:0;padding:12px 64px 16px;color:#eee;font-size:14px;text-align:center;line-height:1.4}
+.eco-lbx__bar b{color:#d5ac63;font-weight:600;margin-right:8px}
+.eco-lbx__ld{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border:3px solid rgba(213,172,99,.3);border-top-color:#d5ac63;border-radius:50%;animation:ecoLbxSp 1s linear infinite;display:none}
+.eco-lbx.loading .eco-lbx__ld{display:block}
+@keyframes ecoLbxSp{to{transform:rotate(360deg)}}
+.eco-lbx-zoomable{cursor:zoom-in}
+@media (max-width:760px){.eco-lbx__p,.eco-lbx__n{display:none}.eco-lbx__img{max-width:100vw;max-height:calc(100vh - 110px)}.eco-lbx__bar{padding:10px 16px 18px;font-size:13px}}
+</style> <script>
+(function(){
+if(window.ecoLbxInit)return;window.ecoLbxInit=1;
+function full(src){return src.replace('thb.tildacdn.com','static.tildacdn.com').replace(/(tila[0-9a-f-]+)\/-\/.*\/([^\/]+)$/,'$1/$2');}
+function init(){
+var sel='.eco-lp__gal img,.eco-lp__ph img,.eco-art img,.eco-lp img.eco-lp__img';
+var imgs=[].slice.call(document.querySelectorAll(sel)).filter(function(i){return /tildacdn/.test(i.currentSrc||i.src)&&!i.closest('a')});
+var seen={};imgs=imgs.filter(function(i){var k=full(i.src);if(seen[k])return false;seen[k]=1;return true});
+if(!imgs.length)return false;
+var box=document.createElement('div');box.className='eco-lbx';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Просмотр фото');
+box.innerHTML='<div class="eco-lbx__st"><img class="eco-lbx__img" alt=""><div class="eco-lbx__ld"></div></div><button class="eco-lbx__btn eco-lbx__x" aria-label="Закрыть">&#10005;</button><button class="eco-lbx__btn eco-lbx__p" aria-label="Предыдущее фото">&#8249;</button><button class="eco-lbx__btn eco-lbx__n" aria-label="Следующее фото">&#8250;</button><div class="eco-lbx__bar"></div>';
+document.body.appendChild(box);
+var im=box.querySelector('.eco-lbx__img'),bar=box.querySelector('.eco-lbx__bar'),st=box.querySelector('.eco-lbx__st');
+var cur=0,s=1,tx=0,ty=0,ov='';
+function apply(anim){im.style.transition=anim?'transform .25s':'opacity .2s';im.style.transform='translate(-50%,-50%) translate('+tx+'px,'+ty+'px) scale('+s+')';box.classList.toggle('zoomed',s>1.01)}
+function reset(){s=1;tx=0;ty=0;apply(true)}
+function clamp(){var w=im.offsetWidth*s,h=im.offsetHeight*s,mx=Math.max(0,(w-innerWidth)/2),my=Math.max(0,(h-innerHeight)/2);tx=Math.max(-mx,Math.min(mx,tx));ty=Math.max(-my,Math.min(my,ty))}
+function show(i){cur=(i+imgs.length)%imgs.length;var t=imgs[cur];box.classList.add('loading');im.style.opacity=.35;
+ im.onload=function(){box.classList.remove('loading');im.style.opacity=1};
+ im.src=t.currentSrc||t.src;var f=full(t.src);var pre=new Image();pre.onload=function(){if(imgs[cur]===t){im.src=f;box.classList.remove('loading');im.style.opacity=1}};pre.src=f;
+ im.alt=t.alt||'';var cap=(t.closest('figure')&&t.closest('figure').querySelector('figcaption'));bar.innerHTML='<b>'+(cur+1)+' / '+imgs.length+'</b>'+((cap?cap.textContent:t.alt)||'').replace(/</g,'&lt;');reset();
+ var nx=new Image();nx.src=full(imgs[(cur+1)%imgs.length].src);}
+function open(i){ov=document.documentElement.style.overflow;document.documentElement.style.overflow='hidden';box.classList.add('on');show(i);box.querySelector('.eco-lbx__x').focus({preventScroll:true})}
+function close(){box.classList.remove('on');document.documentElement.style.overflow=ov;im.removeAttribute('src')}
+imgs.forEach(function(t,i){t.classList.add('eco-lbx-zoomable');t.setAttribute('tabindex','0');t.setAttribute('role','button');t.addEventListener('click',function(e){e.preventDefault();open(i)});t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(i)}})});
+box.querySelector('.eco-lbx__x').onclick=close;box.querySelector('.eco-lbx__p').onclick=function(){show(cur-1)};box.querySelector('.eco-lbx__n').onclick=function(){show(cur+1)};
+document.addEventListener('keydown',function(e){if(!box.classList.contains('on'))return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft')show(cur-1);else if(e.key==='ArrowRight')show(cur+1)});
+st.addEventListener('click',function(e){if(e.target===st&&s<=1.01)close()});
+/* mouse: click to zoom, drag to pan, wheel zoom */
+var md=null,moved=false;
+im.addEventListener('mousedown',function(e){e.preventDefault();md={x:e.clientX,y:e.clientY,tx:tx,ty:ty};moved=false});
+addEventListener('mousemove',function(e){if(!md||s<=1.01)return;var dx=e.clientX-md.x,dy=e.clientY-md.y;if(Math.abs(dx)+Math.abs(dy)>4)moved=true;tx=md.tx+dx;ty=md.ty+dy;clamp();apply(false)});
+addEventListener('mouseup',function(e){if(!md)return;if(!moved){if(s>1.01)reset();else{var r=im.getBoundingClientRect();s=2.2;tx=(r.left+r.width/2-e.clientX)*(s-1);ty=(r.top+r.height/2-e.clientY)*(s-1);clamp();apply(true)}}md=null});
+box.addEventListener('wheel',function(e){if(!box.classList.contains('on'))return;e.preventDefault();s=Math.max(1,Math.min(4,s*(e.deltaY<0?1.15:1/1.15)));if(s<=1.01){s=1;tx=0;ty=0}clamp();apply(false)},{passive:false});
+/* touch: swipe, pinch, pan, double-tap */
+var t0=null,pd=0,ps=1,lastTap=0;
+function dist(t){var a=t[0],b=t[1];return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}
+box.addEventListener('touchstart',function(e){if(e.target.closest('.eco-lbx__btn'))return;if(e.touches.length===2){pd=dist(e.touches);ps=s;t0=null}else if(e.touches.length===1){var p=e.touches[0];t0={x:p.clientX,y:p.clientY,tx:tx,ty:ty,t:Date.now()}}},{passive:true});
+box.addEventListener('touchmove',function(e){if(!box.classList.contains('on'))return;e.preventDefault();
+ if(e.touches.length===2&&pd){s=Math.max(1,Math.min(4,ps*dist(e.touches)/pd));clamp();apply(false)}
+ else if(e.touches.length===1&&t0){var p=e.touches[0],dx=p.clientX-t0.x,dy=p.clientY-t0.y;if(s>1.01){tx=t0.tx+dx;ty=t0.ty+dy;clamp()}else{tx=dx;ty=Math.abs(dy)>Math.abs(dx)?dy:0}apply(false)}},{passive:false});
+box.addEventListener('touchend',function(e){if(e.touches.length)return;if(pd){pd=0;if(s<=1.05)reset();return}if(!t0)return;var dx=tx-t0.tx,dy=ty-t0.ty,dt=Date.now()-t0.t;
+ if(s<=1.01){if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)){show(cur+(dx<0?1:-1))}else if(dy>110){close()}else{var now=Date.now();if(dt<250&&Math.abs(dx)<10&&Math.abs(dy)<10&&now-lastTap<300&&e.target===im){s=2.5;tx=0;ty=0;apply(true);lastTap=0}else{lastTap=now;reset()}}}
+ else{var now2=Date.now();if(dt<250&&Math.abs(dx)<10&&Math.abs(dy)<10){if(now2-lastTap<300){reset();lastTap=0}else lastTap=now2}}
+ t0=null},{passive:true});
+return true;
+}
+if(!init())document.addEventListener('DOMContentLoaded',init);
+})();
+</script> 
